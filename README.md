@@ -13,3 +13,5 @@ Bouafia manal
 #licence
 MIT
 
+## méthode 
+Le taux de croissance est caculer sur la phase exponentielle 
